@@ -6,7 +6,7 @@ Add that line to your `build.gradle` file under your `app` directory into the de
 
 ```implementation 'com.jjoe64:graphview:4.2.2'```
 
-Now you can proceed with [[creating a simple line graph]]. 
+Now you can proceed with [[creating a simple line graph|Simple Graph]]. 
 
 # Alternative way
 
