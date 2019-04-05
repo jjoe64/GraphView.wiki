@@ -1,24 +1,24 @@
 * Gettings started
-  * [[Simple graph|xxx]]
-  * Basics of GraphView
+  * [[Simple graph|documentation/simple_graph]]
+  * [[Basics of GraphView]]
 * Chart types
-  * Line Graph
-  * Bar Graph
-  * Point Graph
-  * Mix up chart types
+  * [[Line Graph]]
+  * [[Bar Graph]]
+  * [[Point Graph]]
+  * [[Mix up chart types]]
 * Interactions
-  * Realtime chart
-  * Zooming and scrolling
-  * Tap listener on data
+  * [[Realtime chart]]
+  * [[Zooming and scrolling]]
+  * [[Tap listener on data]]
 * Labels
-  * Labels and label formatter
-  * Dates as labels
-  * Static labels
+  * [[Labels and label formatter]]
+  * [[Dates as labels]]
+  * [[Static labels]]
 * More
-  * How to link GraphView sources
-  * Style options
-  * Create graph via XML
-  * Legend
-  * Secondary scale axis
-  * Take snapshots
-  * API documentation (JavaDoc)
+  * [[How to link GraphView sources]]
+  * [[Style options]]
+  * [[Create graph via XML]]
+  * [[Legend]]
+  * [[Secondary scale axis]]
+  * [[Take snapshots]]
+  * [[API documentation (JavaDoc)]]
