@@ -25,7 +25,7 @@ LineGraphSeries<DataPoint> series = new LineGraphSeries<>(new DataPoint[] {
 graph.addSeries(series);
 ```
 
-example chart
+![example chart](https://raw.githubusercontent.com/jjoe64/GraphView/master/doc-assets/Screenshot_20161011_210215_1.png)
 
 ## Create a line graph form XML
 
@@ -40,6 +40,8 @@ Important: The .jar file integration does not support XML integration, because t
         app:seriesType="line"
         app:seriesColor="#ee0000" />
 ```
+
+![xml graph](https://raw.githubusercontent.com/jjoe64/GraphView/master/doc-assets/5901645_1.png)
 
 Read more information about [[XML integration]]. 
 
