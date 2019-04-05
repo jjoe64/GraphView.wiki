@@ -1,5 +1,5 @@
 * Gettings started
-  * [[Simple graph|documentation/simple_graph]]
+  * [[Simple graph]]
   * [[Basics of GraphView]]
 * Chart types
   * [[Line Graph]]
