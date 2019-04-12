@@ -6,7 +6,8 @@ This is the recommended way use GraphView: Create a GraphView element in the XML
 
 XML Layout file:
 
-```<com.jjoe64.graphview.GraphView
+```xml
+<com.jjoe64.graphview.GraphView
         android:layout_width="match_parent"
         android:layout_height="200dip"
         android:id="@+id/graph" />
@@ -14,7 +15,8 @@ XML Layout file:
 
 Initialize the GraphView with a series and some data: 
 
-```GraphView graph = (GraphView) findViewById(R.id.graph);
+```java
+GraphView graph = (GraphView) findViewById(R.id.graph);
 LineGraphSeries<DataPoint> series = new LineGraphSeries<>(new DataPoint[] {
           new DataPoint(0, 1),
           new DataPoint(1, 5),
@@ -33,7 +35,8 @@ You can create a graph with data and some stylings in XML layout file via a help
 
 Important: The .jar file integration does not support XML integration, because the custom attributes to define the data and other options can not be used, when you include the library via .jar file.
 
-```<com.jjoe64.graphview.helper.GraphViewXML
+```xml
+<com.jjoe64.graphview.helper.GraphViewXML
         android:layout_width="match_parent"
         android:layout_height="100dip"
         app:seriesData="0=5;2=5;3=0;4=2"
@@ -55,7 +58,8 @@ To change the type of the graph, you have to use another implementation of the s
 
 If you use the GraphViewXML helper you can switch the type via the `app:seriesType` attribute:
 
-```app:seriesType="line"
+```
+app:seriesType="line"
 app:seriesType="bar"
 app:seriesType="points"
 ```
