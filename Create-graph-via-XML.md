@@ -15,7 +15,7 @@ The Syntax is in that format: `X1=Y1;X2=Y2;X3=Y3...`
 
 Here is a very simple example how to use it:
 
-```
+```xml
     <com.jjoe64.graphview.helper.GraphViewXML
         android:layout_width="match_parent"
         android:layout_height="100dip"
@@ -49,7 +49,7 @@ By default the example above will create a LineGraph. You can also change the Ch
 
 Here is a more complex example which will create a Line Graph with a specific color and titles.
 
-```
+```xml
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
