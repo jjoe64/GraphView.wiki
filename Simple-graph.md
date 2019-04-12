@@ -52,9 +52,9 @@ Read more information about [[XML integration]].
 
 To change the type of the graph, you have to use another implementation of the series. Instead of `LineGraphSeries` you can use those alternatives:
 
-* LineGraphSeries
-* BarGraphSeries
-* PointsGraphSeries
+* [[LineGraphSeries|Line Graph]]
+* [[BarGraphSeries|Bar Graph]]
+* [[PointsGraphSeries|Point Graph]]
 
 If you use the GraphViewXML helper you can switch the type via the `app:seriesType` attribute:
 
