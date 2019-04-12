@@ -6,7 +6,7 @@ Just create and add more Series objects of the type you want to have.For every s
 
 Here is an example:
 
-```
+```java
 GraphView graph = (GraphView) findViewById(R.id.graph);
 BarGraphSeries<DataPoint> series = new BarGraphSeries<>(new DataPoint[] {
     new DataPoint(0, -2),
