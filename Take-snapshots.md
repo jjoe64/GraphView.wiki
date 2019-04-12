@@ -6,7 +6,7 @@ It's also possible to just generate the snapshot and use the image data for your
 
 This are the simple calls:
 
-```
+```java
 // directly share it
 graph.takeSnapshotAndShare(mActivity, "exampleGraph", "GraphViewSnapshot");
 
