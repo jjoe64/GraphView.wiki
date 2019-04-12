@@ -7,7 +7,7 @@ All you need to do is set a fixed manual viewport and enable the scaling and/or 
 Here are the lines to activate the scaling and scrolling:
 
 
-```
+```java
         // first series is a line
         DataPoint[] points = new DataPoint[100];
         for (int i = 0; i < points.length; i++) {
@@ -33,7 +33,7 @@ Here are the lines to activate the scaling and scrolling:
 
 So enable/disable only the scrolling and not the zooming, you can use this methods: 
 
-```
+```java
 graph.getViewport().setScrollable(true); // enables horizontal scrolling
 graph.getViewport().setScrollableY(true); // enables vertical scrolling
 graph.getViewport().setScalable(true); // enables horizontal zooming and scrolling
