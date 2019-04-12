@@ -8,7 +8,7 @@ One important point: When using dates as X values, the rounding of the bounds to
 ​
 Here is an example:
 
-```
+```java
 // generate Dates
 Calendar calendar = Calendar.getInstance();
 Date d1 = calendar.getTime();
