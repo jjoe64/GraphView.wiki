@@ -1,6 +1,6 @@
 # Learn about the basics
 
-GraphView is a custom View, that can be used to plot diagrams in your Android app. Because it extends the base View class of Android, you can use it like any other View in your layout. You can create simple graphs completely [[declarative in the layout XML file]], or create more complex graphs programmatically in your Java code.
+GraphView is a custom View, that can be used to plot diagrams in your Android app. Because it extends the base View class of Android, you can use it like any other View in your layout. You can create simple graphs completely [[declarative in the layout XML file|Create graph via XML]], or create more complex graphs programmatically in your Java code.
 
 
 Here is an important overview of the GraphView components:
@@ -20,7 +20,8 @@ The viewport defines the part that is currently visible. By default the viewport
 
 To activate scaling and zooming use this methods:
 
-```// activate horizontal zooming and scrolling
+```java
+// activate horizontal zooming and scrolling
 graphview.getViewport().setScalable(true);
 
 // activate horizontal scrolling
@@ -35,7 +36,8 @@ graphview.getViewport().setScrollableY(true);
 
 To set a fixed manual viewport use this: 
 
-```// set manual X bounds
+```java
+// set manual X bounds
 graph.getViewport().setXAxisBoundsManual(true);
 graph.getViewport().setMinX(0.5);
 graph.getViewport().setMaxX(3.5);
@@ -52,4 +54,4 @@ The GridLabelRenderer is responsible for the generation of the vertical and hori
 
 * graph.getGridLabelRenderer().setNumVerticalLabels / setNumHorizontalLabels
 * graph.getGridLabelRenderer().setVerticalAxisTitle / setHorizontalAxisTitle
-* for more information read the article about the [[styling options]].
+* for more information read the article about the [[Style options]].
