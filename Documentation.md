@@ -21,4 +21,4 @@
   * [[Legend]]
   * [[Secondary scale axis]]
   * [[Take snapshots]]
-  * [[API documentation (JavaDoc)]]
+  * [[API documentation (JavaDoc)|http://jjoe64.github.io/GraphView/javadoc/]]
