@@ -36,7 +36,7 @@ There are many options:
 * Show/Hide horizontal/vertical labels
 * Labels color for horizontal, vertical and the second scale axis
 * Labels text alignment
-* Label Formatter. Get more information about label formatter.
+* Label Formatter. Get more information about [[Labels and label formatter]].
 * Padding
 * Highlight zero lines. This is a flag whether the line for zero points (Y=0 or X=0) should be highlighted with a more fat line.
 * Grid color
@@ -60,7 +60,7 @@ To change the legend options you use the graphView.getLegendRenderer() object. T
 
 * setVisible()
 
-Find more information about legend here.
+Find more information about [[Legend]] here.
 
 ## Series options
 
@@ -70,4 +70,4 @@ This are the general options regardless of the type:
 
 * Title
 * Color
-* OnDataPointTapListener. Get more information about that.
+* OnDataPointTapListener. Get more information about [[Tap listener on data]].
