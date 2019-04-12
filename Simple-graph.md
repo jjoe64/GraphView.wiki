@@ -33,7 +33,7 @@ graph.addSeries(series);
 
 You can create a graph with data and some stylings in XML layout file via a helper class. If you want to use all features of GraphView it is recommended to do the setup on Java side.
 
-Important: The .jar file integration does not support XML integration, because the custom attributes to define the data and other options can not be used, when you include the library via .jar file.
+**Important: The .jar file integration does not support XML integration, because the custom attributes to define the data and other options can not be used, when you include the library via .jar file.**
 
 ```xml
 <com.jjoe64.graphview.helper.GraphViewXML
