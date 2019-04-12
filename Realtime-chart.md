@@ -12,7 +12,7 @@ It is possible to alter the data of the graph at runtime, so you can plot realti
 
 See a full example:
 
-```
+```java
 public class RealtimeUpdates extends Fragment {
     private final Handler mHandler = new Handler();
     private Runnable mTimer1;
