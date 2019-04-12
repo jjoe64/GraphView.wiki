@@ -4,7 +4,7 @@ It is possible to add a tap listener, that will be called if the user taps on a 
 
 Here is an example: 
 
-```
+```java
 series.setOnDataPointTapListener(new OnDataPointTapListener() {
     @Override
     public void onTap(Series series, DataPointInterface dataPoint) {
