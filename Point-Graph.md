@@ -18,7 +18,7 @@ Options:
 
 Here is an example with the different shapes and a custom shape:
 
-```
+```java
 GraphView graph = (GraphView) findViewById(R.id.graph);
 PointsGraphSeries<DataPoint> series = new PointsGraphSeries<>(new DataPoint[] {
     new DataPoint(0, -2),
