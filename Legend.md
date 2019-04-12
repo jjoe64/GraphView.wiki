@@ -1,11 +1,11 @@
 # Chart Legend
 
-To display the chart's legend, just call graph.getLegendRenderer().setVisible(true);. You can customize the legend's width and position or alignment.
+To display the chart's legend, just call `graph.getLegendRenderer().setVisible(true);`. You can customize the legend's width and position or alignment.
 The title and color that will be used for the series description is the title and color from the series objects.
 
-See BaseSeries#setTitle and BaseSeries#setColor.
+See `BaseSeries#setTitle` and `BaseSeries#setColor`.
 
-**Position:** By default the legend has a horizontal alignment to the right. The vertical alignment can be set via #setAlign (TOP, MIDDLE, BOTTOM). It is also possible to set a specific position via absolute coordinates via #setFixedPosition(x, y).
+**Position:** By default the legend has a horizontal alignment to the right. The vertical alignment can be set via `#setAlign (TOP, MIDDLE, BOTTOM)`. It is also possible to set a specific position via absolute coordinates via `#setFixedPosition(x, y)`.
 
 Other options/styles that can be customized:
 
@@ -26,7 +26,7 @@ Other options/styles that can be customized:
 
 Here is an example: 
 
-```
+```java
 GraphView graph = (GraphView) findViewById(R.id.graph);
 LineGraphSeries<DataPoint> series = new LineGraphSeries<>(new DataPoint[] {
     new DataPoint(0, 1),
