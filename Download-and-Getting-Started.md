@@ -12,5 +12,4 @@ Now you can proceed with [[creating a simple line graph|Simple Graph]].
 
 # Alternative way
 
-Clone the github repository and [[link your project with the GraphView library project|How to link GraphView sources
-]]. Then you have full control over the sources and can modify or debug it directly. 
+Clone the github repository and [[link your project with the GraphView library project|How to link GraphView sources]]. Then you have full control over the sources and can modify or debug it directly. 
