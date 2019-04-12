@@ -20,7 +20,7 @@ By default this will plot a line between the single data points, no matter how m
 * Custom Paint object
   If you want to have some more freedom you can change the series to use your own custom paint object for plotting the lines. You could for example generate dotted lines. Set your custom paint via setCutomPaint();
 
-```
+```java
 // styling series
 series.setTitle("Random Curve 1");
 series.setColor(Color.GREEN);
