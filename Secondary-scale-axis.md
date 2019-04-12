@@ -12,7 +12,7 @@ and set the manual viewport via `graphView.getSecondScale().setMinY()` and `.set
 
 Here is an example:
 
-```
+```java
 GraphView graph = (GraphView) findViewById(R.id.graph);
 LineGraphSeries<DataPoint> series = new LineGraphSeries<>(new DataPoint[] {
     new DataPoint(0, 1),
