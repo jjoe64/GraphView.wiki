@@ -17,7 +17,7 @@ There are some styling options:
 
 Here is an example with the styling options:
 
-```
+```java
 GraphView graph = (GraphView) findViewById(R.id.graph);
 BarGraphSeries<DataPoint> series = new BarGraphSeries<>(new DataPoint[] {
     new DataPoint(0, -1),
