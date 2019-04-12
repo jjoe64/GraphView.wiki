@@ -29,7 +29,7 @@ graph.addSeries(series);
 
 ![example chart](https://raw.githubusercontent.com/jjoe64/GraphView/master/doc-assets/Screenshot_20161011_210215_1.png)
 
-## Create a line graph form XML
+## Create a line graph from XML
 
 You can create a graph with data and some stylings in XML layout file via a helper class. If you want to use all features of GraphView it is recommended to do the setup on Java side.
 
