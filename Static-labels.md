@@ -6,7 +6,7 @@ Static labels can be combined with normal (dynamic) labels, to have for instance
 
 You have to use the `StaticLabelsFormatter`. Here you can set the horizontal and/or the vertical static labels, and you have to option to define a custom label formatter for the dynamic labels - if you have.
 
-```
+```java
 // use static labels for horizontal and vertical labels
 StaticLabelsFormatter staticLabelsFormatter = new StaticLabelsFormatter(graph);
 staticLabelsFormatter.setHorizontalLabels(new String[] {"old", "middle", "new"});
