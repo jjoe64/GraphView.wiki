@@ -1,7 +1,7 @@
 # Labels and Label Formatter
 
 Generally, you do not need to take care for the labels. GraphView will automatically generate and format the labels for you, so that the float-numbers won't get too big.
-Anyway, you have the option to change how the labels are generated. For this, you have to set your own label formatter to the `GridLabelRenderer`.
+However, you have the option to change how the labels are generated. For this, you have to set your own label formatter to the `GridLabelRenderer`.
 The most simple way is to change the number format. For this you can use the `DefaultLabelFormatter` and pass your date formats as arguments.
 
 ```java
