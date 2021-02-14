@@ -31,7 +31,7 @@ Here are the lines to activate the scaling and scrolling:
         graph.addSeries(series);
 ```
 
-So enable/disable only the scrolling and not the zooming, you can use this methods: 
+So enable/disable only the scrolling and not the zooming, you can use these methods: 
 
 ```java
 graph.getViewport().setScrollable(true); // enables horizontal scrolling
