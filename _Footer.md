@@ -1,1 +1,1 @@
-thanks for reading :)
+Muchas gracias por la documentación
