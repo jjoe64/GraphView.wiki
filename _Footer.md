@@ -1,1 +1,1 @@
-.$ git clone https://github.com/jjoe64/GraphView.git
+.$ git- https://github.com/jjoe64/GraphView.git
